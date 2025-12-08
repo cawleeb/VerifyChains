@@ -1,2 +1,2 @@
-# VerifyChains
-Building data version history auth on the blockchain.
+# Verify Chains
+Data version history auth on the blockchain.
